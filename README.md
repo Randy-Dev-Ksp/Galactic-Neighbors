@@ -133,8 +133,8 @@ Also, to note, you might see a lot of red dwarf systems made by me, as they are 
 - Blackrack's Volumetric Clouds V5
 
 
-# Want to use assets from this mod? 
-### For non commercial purposes use this attribution 
+# Can you use assets from Galactic Neighbors?
+### You are not allowed to redistribute any content of Galactic Neighbors whatsoever.
 Galactic Neighbors Licensed under CC BY-NC-ND 4.0 Original creator: [robloc_rat] [https://github.com/Randy-Dev-Ksp/Galactic-Neighbors-BETA?tab=License-1-ov-file]
 
 # Licensing
