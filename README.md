@@ -14,10 +14,10 @@ Mods such as Scatterer, EVE, Blackrack's Volumetric Clouds, Parallax, Kopernicus
 # Overview on the mod
 
 Galactic Neighbors is a mod for Kerbal Space Program that expands the limits of the Kerbol system. 
-So far it's in its beta phase, so it only has around 9 planets and 6 moons. Despite the low count of bodies, the mod is still packed with interesting and cool places to visit! Alpha Kerbonis and Beta Kerbonis are a pair of red dwarfs, with a compact layout of planets. 
-There are some especially interesting and unique places, like Harpy. A planet covered in an eternal global dust storm. Or Eur, a moon with rings that orbits a pair of gas giants, making for a stunning scene. 
-In each system, I'm also sure to include a planet or two that is semi-habitable. I do this because, well that's my jam. 
-I've always been upset and disappointed about not finding life in different planet packs, but with Galactic Neighbors, you'll be able to find a comfortable place for your kerbals to live (Probably eternally knowing the ksp community) in every star pack. 
+Galactic Neighbors has come a long way since its beta release, and now has a lot more to offer! 
+
+Uhh more rewriting this later cause I gotta go so like ok
+
 
 # What this mod supports visually 
 
@@ -46,7 +46,7 @@ I've always been upset and disappointed about not finding life in different plan
 
 # What's included in this mod? 
 
-### 3 separate star systems, including 5 stars, and 1 black hole!
+### 4 separate star systems, including 7 stars, and 1 black hole!
 
 ### Galactic Neighbors also has 40+ planets + Moons!
 
@@ -73,10 +73,15 @@ Also, to note, you might see a lot of red dwarf systems made by me, as they are 
 
 - Odo expansion, a Kerbol expansion that is similar to the real Pluto system in our solar system.
 - Corpse system, a city-sized pulsar with dead planets.
-- Kerberan system, a star in its red giant phase, some planets here will be a hellscape.
+- Kerbaran system, a star in its red giant phase, some planets here will be a hellscape.
 - Zeno system, a white dwarf system, with planets farther out, due to the closer ones being consumed.
+- 
 
 # Install guides, Licensing, and Image gallery
+
+> [!WARNING]
+> Please follow the install guide to avoid further issues and frustration.
+> If the install guide is too hard to understand, you can always @ me in my discord server.
 
 ### For those who haven't installed on github before, the installs are releases on the right half of the screen.
 
@@ -116,9 +121,8 @@ Also, to note, you might see a lot of red dwarf systems made by me, as they are 
 </table>
 </details>
 
-# Mod Dependencies (DO NOT MISS THIS STEP)
-
-## Install all of these dependencies and recommendations for Galactic Neighbors to work correctly.
+> [!IMPORTANT]
+> Install all of these dependencies and recommendations for Galactic Neighbors to work correctly.
 
 ### Required dependencies
 
@@ -132,13 +136,30 @@ Also, to note, you might see a lot of red dwarf systems made by me, as they are 
 - EVE Redux
 - Blackrack's Volumetric Clouds V5
 
+> [!WARNING]
+> Compatibility with other mods
 
-# Can you use assets from Galactic Neighbors?
-### You are not allowed to redistribute any content of Galactic Neighbors whatsoever.
-Galactic Neighbors Licensed under CC BY-NC-ND 4.0 Original creator: [robloc_rat] [https://github.com/Randy-Dev-Ksp/Galactic-Neighbors-BETA?tab=License-1-ov-file]
+### Here are some incompatible planet packs, ways to get around them, and known issues about them. 
+
+### KSS2 Nova Kiribani system
+> KSS2 as a whole works, but there have been some issues with Nova Kiribani and Galactic Neighbors. This is a currently unknown issue. Try at your own risk.
+> Nova Kiribani also conflicts with the Abyss system in Galactic Neighbors. To get around this, either delete the whole Abyss system, or delete Abyss.cfg in the Nova Kiribani system files.
+
+### CS Anubis system paired ONLY with LTE expansion.
+> To get around this, delete the LTE expansion, or delete Ra.cfg in the Anubis system files.
+
+### Real scale compatibility (RSS, SOL, JNSQ)
+
+Galactic Neighbors has not been tested with mods like RSS, Sol, or JNSQ yet. 
+It is advised not to use Galactic Neighbors along these mods. 
+However, if you do install Galactic Neighbors with these mods, most of the functionality should remain the same. 
+> Galactic Neighbors will soon be able to be scaled to 2.5x, 5x, and 10x scale. 
+
 
 # Licensing
 Galactic Neighbors is licensed under CC BY-NC-ND 4.0 
+> [!CAUTION]
+> You are not allowed to redistribute or present Galactic Neighbors as your own. More info can be found in the dropdown.
 <details>
 <summary>Learn more</summary>
   Galactic Neighbors is licensed under CC BY-NC-ND 4.0. The CC BY-NC-ND 4.0 Makes sure that you do not release any edited or unedited version of the mod without permission from myself, robloc_rat. You also may not redistribute or present Galactic Neighbors as your own. However you may share or make content about Galactic Neighbors, as well as make private non-commercial modifications to Galactic Neighbors. 
