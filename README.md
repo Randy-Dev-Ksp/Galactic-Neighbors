@@ -75,7 +75,9 @@ Also, to note, you might see a lot of red dwarf systems made by me, as they are 
 - Corpse system, a city-sized pulsar with dead planets.
 - Kerbaran system, a star in its red giant phase, some planets here will be a hellscape.
 - Zeno system, a white dwarf system, with planets farther out, due to the closer ones being consumed.
-- 
+
+> [!IMPORTANT]
+> No AI code was used for this project. The only instances in which it was used was for troubleshooting bugs and finding errors. 
 
 # Install guides, Licensing, and Image gallery
 
