@@ -11,13 +11,16 @@
 In my opinion, the Ksp modding community has made Ksp a much more improved, and better game.
 Mods such as Scatterer, EVE, Blackrack's Volumetric Clouds, Parallax, Kopernicus, Singularity, and the Kcalbeloh System have arguably made ksp a much better game. I think that by playing a role in the modding community myself, I can make the Ksp community just a bit better. 
 
-# Overview on the mod
+# Overview on the mod + How it got here
 
 Galactic Neighbors is a mod for Kerbal Space Program that expands the limits of the Kerbol system. 
 Galactic Neighbors has come a long way since its beta release, and now has a lot more to offer! 
+In the first stage, there was the Alpha-Kerbonis system. Looking back now, it was, well, primitive compared to what I can do now. 
+The mod finally started to get a lot better when the Abyss system was released, and that came with much better cloud configs, textures, and more. 
+And finally, closer to present day, we have probably the second best system ever released: Kerboltis-1. 
+Everything was so much more refined than Abyss, and parallax scaled configs probably played a big role in the visual side of things. 
 
-Uhh more rewriting this later cause I gotta go so like ok
-
+Rewriting more later bye
 
 # What this mod supports visually 
 
