@@ -4,7 +4,7 @@
 
 <img width="2000" height="1080" alt="Logo" src="https://github.com/user-attachments/assets/f6d70633-19df-4fe2-adaa-50ea91d44095" />
 
-> Just the logo image, does not represent
+> Just the logo image, does not represent any existing system now. 
 
 # My view on Ksp modding
 
