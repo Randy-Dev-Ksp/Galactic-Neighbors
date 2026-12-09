@@ -2,9 +2,9 @@
 
 ### Galactic Neighbors is brought to you by: Randy 
 
-<img width="1919" height="1079" alt="Screenshot 2026-10-10 084005" src="https://github.com/user-attachments/assets/c99fe138-56f6-4d42-a777-2489b9e5e042" />
+<img width="2000" height="1080" alt="Logo" src="https://github.com/user-attachments/assets/f6d70633-19df-4fe2-adaa-50ea91d44095" />
 
-> View from Eur
+> Just the logo image, does not represent
 
 # My view on Ksp modding
 
@@ -19,8 +19,6 @@ In the first stage, there was the Alpha-Kerbonis system. Looking back now, it wa
 The mod finally started to get a lot better when the Abyss system was released, and that came with much better cloud configs, textures, and more. 
 And finally, closer to present day, we have probably the second best system ever released: Kerboltis-1. 
 Everything was so much more refined than Abyss, and parallax scaled configs probably played a big role in the visual side of things. 
-
-Rewriting more later bye
 
 # What this mod supports visually 
 
@@ -79,9 +77,6 @@ Also, to note, you might see a lot of red dwarf systems made by me, as they are 
 - Kerbaran system, a star in its red giant phase, some planets here will be a hellscape.
 - Zeno system, a white dwarf system, with planets farther out, due to the closer ones being consumed.
 
-> [!IMPORTANT]
-> No AI code was used for this project. The only instances in which it was used was for troubleshooting bugs and finding errors. 
-
 # Install guides, Licensing, and Image gallery
 
 > [!WARNING]
@@ -127,7 +122,7 @@ Also, to note, you might see a lot of red dwarf systems made by me, as they are 
 </details>
 
 > [!IMPORTANT]
-> Install all of these dependencies and recommendations for Galactic Neighbors to work correctly.
+> ### Install all of these dependencies and recommendations for Galactic Neighbors to work correctly.
 
 ### Required dependencies
 
@@ -142,7 +137,7 @@ Also, to note, you might see a lot of red dwarf systems made by me, as they are 
 - Blackrack's Volumetric Clouds V5
 
 > [!WARNING]
-> Compatibility with other mods
+> ### Compatibility with other mods
 
 ### Here are some incompatible planet packs, ways to get around them, and known issues about them. 
 
@@ -158,8 +153,11 @@ Also, to note, you might see a lot of red dwarf systems made by me, as they are 
 Galactic Neighbors has not been tested with mods like RSS, Sol, or JNSQ yet. 
 It is advised not to use Galactic Neighbors along these mods. 
 However, if you do install Galactic Neighbors with these mods, most of the functionality should remain the same. 
-> Galactic Neighbors will soon be able to be scaled to 2.5x, 5x, and 10x scale. 
+> Galactic Neighbors will soon be able to be scaled to 2.5x, 5x, and 10x scale.
 
+> [!IMPORTANT]
+> ### AI Usage
+> No AI generated textures or code were used in Galactic Neighbors.
 
 # Licensing
 Galactic Neighbors is licensed under CC BY-NC-ND 4.0 
